@@ -1,12 +1,12 @@
 # Usage metrics
 
-Updated 2026-11-30 by `scripts/collect_metrics.py`. Raw history is in the CSV files in this folder.
+Updated 2026-12-04 by `scripts/collect_metrics.py`. Raw history is in the CSV files in this folder.
 
 | Metric | Value |
 |---|---|
-| GitHub stars | 0 |
+| GitHub stars | 1 |
 | Forks | 0 |
 | Watchers | 0 |
 | Repositories that depend on it | n/a |
 | Repository views since 2026-10-08 | 20 |
-| Repository clones since 2026-10-08 | 321 |
+| Repository clones since 2026-10-08 | 336 |
