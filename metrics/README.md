@@ -1,6 +1,6 @@
 # Usage metrics
 
-Updated 2026-12-24 by `scripts/collect_metrics.py`. Raw history is in the CSV files in this folder.
+Updated 2026-12-28 by `scripts/collect_metrics.py`. Raw history is in the CSV files in this folder.
 
 | Metric | Value |
 |---|---|
@@ -8,5 +8,5 @@ Updated 2026-12-24 by `scripts/collect_metrics.py`. Raw history is in the CSV fi
 | Forks | 0 |
 | Watchers | 0 |
 | Repositories that depend on it | n/a |
-| Repository views since 2026-10-08 | 32 |
-| Repository clones since 2026-10-08 | 471 |
+| Repository views since 2026-10-08 | 52 |
+| Repository clones since 2026-10-08 | 543 |
